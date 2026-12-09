@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17243a">
+  <meta name="description" content="Hellenica — uma base de conhecimento bilíngue sobre a Grécia Antiga.">
+  <title>Hellenica — Ancient Greek Civilization</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101827;--panel:#18263a;--ink:#f5f0e6;--muted:#b9c1cc;--gold:#d7b56d;--line:#34445b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#263b55 0,transparent 38%),var(--bg);color:var(--ink);font:16px/1.65 Georgia,"Times New Roman",serif}
+    a{color:inherit}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);font-family:system-ui,sans-serif}.brand{font-weight:750;letter-spacing:.18em;color:var(--gold);text-decoration:none}.lang{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:9px 14px;border-radius:999px;cursor:pointer}
+    .hero{padding:100px 0 88px;max-width:850px}.eyebrow{color:var(--gold);font:700 12px/1.4 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(3rem,8vw,6.5rem);line-height:.98;margin:20px 0 24px;font-weight:500;letter-spacing:-.045em}.hero p{font-size:clamp(1.1rem,2.5vw,1.35rem);color:var(--muted);max-width:680px}.rule{width:76px;height:2px;background:var(--gold);margin:32px 0}
+    .section{padding:54px 0}.section h2{font-size:2rem;font-weight:500;margin:0 0 12px}.intro{color:var(--muted);max-width:680px;margin:0 0 28px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.tile{padding:24px;background:linear-gradient(145deg,#1c2c42,#152236);border:1px solid var(--line);border-radius:12px;min-height:180px}.tile .num{color:var(--gold);font:700 12px system-ui,sans-serif;letter-spacing:.12em}.tile h3{font-size:1.35rem;font-weight:500;margin:15px 0 8px}.tile p{color:var(--muted);margin:0;font-size:.98rem}
+    .about{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:44px 0;margin-top:20px}.about p{color:var(--muted);max-width:760px}.foot{padding:30px 0 45px;color:var(--muted);font:13px system-ui,sans-serif;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:600px){.hero{padding:72px 0 58px}.section{padding:38px 0}.top{padding:18px 0}}
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="#" aria-label="Hellenica home">HELLENICA</a>
+    <button class="lang" id="language" type="button" aria-label="Change language">EN · English</button>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow" data-pt="Uma jornada pela Grécia Antiga" data-en="A journey through Ancient Greece">Uma jornada pela Grécia Antiga</div>
+      <h1>Hellenica</h1>
+      <p data-pt="Um espaço de conhecimento dedicado à civilização que transformou a maneira como pensamos, investigamos o mundo e contamos histórias." data-en="A knowledge space dedicated to the civilization that transformed how we think, explore the world, and tell stories.">Um espaço de conhecimento dedicado à civilização que transformou a maneira como pensamos, investigamos o mundo e contamos histórias.</p>
+      <div class="rule"></div>
+    </section>
+    <section class="section">
+      <h2 data-pt="Explore o conhecimento" data-en="Explore the knowledge">Explore o conhecimento</h2>
+      <p class="intro" data-pt="Filosofia, mitologia, história e outras expressões de uma cultura que continua presente no mundo contemporâneo." data-en="Philosophy, mythology, history, and other expressions of a culture that remains present in the contemporary world.">Filosofia, mitologia, história e outras expressões de uma cultura que continua presente no mundo contemporâneo.</p>
+      <div class="grid">
+        <article class="tile"><span class="num">01</span><h3 data-pt="Filosofia" data-en="Philosophy">Filosofia</h3><p data-pt="Pensadores, escolas filosóficas, ideias e debates que moldaram o pensamento ocidental." data-en="Thinkers, philosophical schools, ideas, and debates that shaped Western thought.">Pensadores, escolas filosóficas, ideias e debates que moldaram o pensamento ocidental.</p></article>
+        <article class="tile"><span class="num">02</span><h3 data-pt="Mitologia" data-en="Mythology">Mitologia</h3><p data-pt="Deuses, titãs, heróis, criaturas e narrativas do imaginário grego." data-en="Gods, Titans, heroes, creatures, and stories from the Greek imagination.">Deuses, titãs, heróis, criaturas e narrativas do imaginário grego.</p></article>
+        <article class="tile"><span class="num">03</span><h3 data-pt="História" data-en="History">História</h3><p data-pt="Períodos, cidades, conflitos, sociedade e acontecimentos do mundo helênico." data-en="Periods, city-states, conflicts, society, and events of the Hellenic world.">Períodos, cidades, conflitos, sociedade e acontecimentos do mundo helênico.</p></article>
+        <article class="tile"><span class="num">04</span><h3 data-pt="Ciência" data-en="Science">Ciência</h3><p data-pt="Matemática, medicina, astronomia e investigação da natureza." data-en="Mathematics, medicine, astronomy, and the study of nature.">Matemática, medicina, astronomia e investigação da natureza.</p></article>
+        <article class="tile"><span class="num">05</span><h3 data-pt="Arte e literatura" data-en="Art and literature">Arte e literatura</h3><p data-pt="Teatro, poesia, arquitetura, escultura e legado artístico." data-en="Theatre, poetry, architecture, sculpture, and artistic legacy.">Teatro, poesia, arquitetura, escultura e legado artístico.</p></article>
+        <article class="tile"><span class="num">06</span><h3 data-pt="Cultura e sociedade" data-en="Culture and society">Cultura e sociedade</h3><p data-pt="Costumes, religião, educação, política e vida cotidiana." data-en="Customs, religion, education, politics, and everyday life.">Costumes, religião, educação, política e vida cotidiana.</p></article>
+      </div>
+    </section>
+    <section class="about">
+      <div class="eyebrow" data-pt="Sobre o projeto" data-en="About the project">Sobre o projeto</div>
+      <h2 data-pt="Conhecimento sem fronteiras" data-en="Knowledge without borders">Conhecimento sem fronteiras</h2>
+      <p data-pt="Hellenica é uma base de conhecimento bilíngue, em português e inglês, criada para organizar e compartilhar conteúdos sobre a Grécia Antiga. O projeto conecta fontes, conceitos, personagens e acontecimentos para tornar esse legado mais acessível." data-en="Hellenica is a bilingual knowledge base, in Portuguese and English, created to organize and share content about Ancient Greece. The project connects sources, concepts, people, and events to make this legacy more accessible.">Hellenica é uma base de conhecimento bilíngue, em português e inglês, criada para organizar e compartilhar conteúdos sobre a Grécia Antiga. O projeto conecta fontes, conceitos, personagens e acontecimentos para tornar esse legado mais acessível.</p>
+    </section>
+  </main>
+  <footer class="wrap foot"><span>HELLENICA · Ancient Greek knowledge</span><span>Português · English</span></footer>
+  <script>
+    const button=document.getElementById('language');let lang='pt';
+    button.addEventListener('click',()=>{lang=lang==='pt'?'en':'pt';document.documentElement.lang=lang==='pt'?'pt-BR':'en';document.querySelectorAll('[data-pt]').forEach(el=>{el.textContent=el.dataset[lang]});button.textContent=lang==='pt'?'EN · English':'PT · Português';button.setAttribute('aria-label',lang==='pt'?'Change language':'Alterar idioma')});
+  </script>
+</body>
+</html>
